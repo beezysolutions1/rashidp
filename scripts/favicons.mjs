@@ -6,7 +6,7 @@
 import { writeFileSync } from "node:fs";
 import sharp from "sharp";
 
-const MODE = "photo";
+const MODE = "monogram";
 const PHOTO = {
   file: "assets/portrait.jpg",
   crop: { left: 460, top: 160, width: 580, height: 580 },      // head & shoulders, for large icons
