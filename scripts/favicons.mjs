@@ -17,6 +17,7 @@ const photo = (size) =>
   sharp(PHOTO.file).extract(size <= 48 ? PHOTO.tightCrop : PHOTO.crop)
     .grayscale().linear(1.25, -32) // matches .mono-img (grayscale, contrast 125%)
     .resize(size, size, { kernel: "lanczos3" }).sharpen(size <= 48 ? { sigma: 0.6 } : undefined)
+    .toColourspace("b-w") // single grey channel: same look, much smaller files
     .png({ compressionLevel: 9 }).toBuffer();
 const vector = (src, size) => sharp(src, { density: 600 }).resize(size, size).png({ compressionLevel: 9 }).toBuffer();
 
