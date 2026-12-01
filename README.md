@@ -24,6 +24,7 @@ still empty or `"#"`.
 | Portrait / source photos | `assets/` — `npm run build` makes grayscale AVIF/WebP/JPEG sizes in `public/images/` |
 | Venture logos, coming-soon thumbnails | `public/images/` — reference as `/images/<file>` in the config |
 | Social-share image | generated from `assets/portrait.jpg` → `public/images/og.jpg` |
+| Favicon / app icons | `public/favicon.svg` (tabs) and `assets/app-icon.svg` (large) → run `npm run favicons` |
 | Page title, description, domain | `seo` in the config |
 
 To change the portrait crop, edit `hero.portrait.position` (e.g. `"50% 5%"` moves it up).

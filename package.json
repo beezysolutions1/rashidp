@@ -8,7 +8,8 @@
     "images": "node scripts/images.mjs",
     "build": "npm run images && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
-    "lint": "eslint src scripts"
+    "lint": "eslint src scripts",
+    "favicons": "node scripts/favicons.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
